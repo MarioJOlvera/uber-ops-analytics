@@ -1,0 +1,10 @@
+# Data (do not track raw datasets)
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.json
+data/interim/*
+data/processed/*
+data/external/*
+!data/**/.gitkeep
+
+
